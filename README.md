@@ -1,4 +1,10 @@
-## Hi there 👋
+# ¡Hola! 👋
+
+Estoy retomando mi actividad en GitHub, pero durante los últimos años 
+he estado trabajando principalmente en **GitLab**.
+
+🚀 **Puedes ver la mayoría de mis ejercicios y proyectos aquí:**
+👉 [Mi perfil en GitLab](https://gitlab.com/jmanuel.velasco)
 
 <!--
 **jmvelasco/jmvelasco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
